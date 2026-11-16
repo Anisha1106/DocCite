@@ -5,7 +5,7 @@ from transformers import TextIteratorStreamer, pipeline
 
 from retrieve import search
 
-MODEL = "Qwen/Qwen2.5-1.5B-Instruct"
+MODEL = "Qwen/Qwen2.5-0.5B-Instruct"
 _generator = None
 
 SYSTEM_PROMPT = """You answer questions using only the provided context.
