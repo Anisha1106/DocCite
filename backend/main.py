@@ -1,9 +1,11 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
+import json
+from fastapi.responses import StreamingResponse
 
-from ask import ask
 
+from ask import ask, ask_stream
 app = FastAPI(title="RAG Chat API")
 
 app.add_middleware(
@@ -39,3 +41,11 @@ def health() -> dict:
 def ask_question(request: AskRequest) -> AskResponse:
     answer, results = ask(request.question)
     return AskResponse(answer=answer, sources=results)
+
+@app.post("/api/ask/stream")
+def ask_question_stream(request: AskRequest) -> StreamingResponse:
+    def lines():
+        for event in ask_stream(request.question):
+            yield json.dumps(event) + "\n"
+
+    return StreamingResponse(lines(), media_type="application/x-ndjson")
