@@ -1,0 +1,298 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R] /Count 12 >> endobj
+3 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+4 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >> endobj
+5 0 obj << /Length 553 >> stream
+BT
+/F1 13 Tf
+72 740 Td
+(Page 1: Welcome and Working Hours) Tj
+/F1 11 Tf
+0 -24 Td
+(Northbridge Tech operates on flexible core hours from 10:00 AM to 4:00 PM) Tj
+0 -16 Td
+(local time. Full-time staff work 40 hours per week across five business days.) Tj
+0 -16 Td
+(New hires complete a five-day orientation program covering workplace tools,) Tj
+0 -16 Td
+(team workflows, and safety procedures before joining project sprints. Office) Tj
+0 -16 Td
+(badge access is active from 7:00 AM to 9:00 PM under Building Pass Rule) Tj
+0 -16 Td
+(BLD-101.) Tj
+0 -16 Td
+ET
+endstream endobj
+6 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 3 0 R >> >> >> endobj
+7 0 obj << /Length 590 >> stream
+BT
+/F1 13 Tf
+72 740 Td
+(Page 2: Annual Leave and Time Off) Tj
+/F1 11 Tf
+0 -24 Td
+(New employees receive 16 working days of paid annual leave during their first) Tj
+0 -16 Td
+(year of service. One additional leave day is earned for each completed year,) Tj
+0 -16 Td
+(up to a maximum of 24 days. Unused annual leave up to 5 days may be carried) Tj
+0 -16 Td
+(over into the first quarter of the next year. Leave requests longer than three) Tj
+0 -16 Td
+(consecutive days must be submitted under Form HR-204 at least ten business) Tj
+0 -16 Td
+(days in advance for manager approval.) Tj
+0 -16 Td
+ET
+endstream endobj
+8 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 3 0 R >> >> >> endobj
+9 0 obj << /Length 584 >> stream
+BT
+/F1 13 Tf
+72 740 Td
+(Page 3: Sick Leave and Medical Benefits) Tj
+/F1 11 Tf
+0 -24 Td
+(Employees are entitled to 12 paid sick days per calendar year without) Tj
+0 -16 Td
+(requiring a doctor's note for absences of two days or fewer. Absences of three) Tj
+0 -16 Td
+(or more consecutive days require a medical certificate uploaded to the) Tj
+0 -16 Td
+(wellness portal under Policy MED-118. Outpatient dental and vision coverage) Tj
+0 -16 Td
+(begins on the first day of the month following hire, with annual reimbursement) Tj
+0 -16 Td
+(capped at 600 dollars per employee.) Tj
+0 -16 Td
+ET
+endstream endobj
+10 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 11 0 R /Resources << /Font << /F1 3 0 R >> >> >> endobj
+11 0 obj << /Length 594 >> stream
+BT
+/F1 13 Tf
+72 740 Td
+(Page 4: Remote Work and Equipment Stipend) Tj
+/F1 11 Tf
+0 -24 Td
+(Hybrid team members work from the office on Tuesdays and Wednesdays and may) Tj
+0 -16 Td
+(work remotely on Mondays, Thursdays, and Fridays. Every new engineer receives) Tj
+0 -16 Td
+(a one-time home-office stipend of 750 dollars for an ergonomic chair, monitor,) Tj
+0 -16 Td
+(or desk accessories. Receipts must be tagged with Expense Code EQP-305 within) Tj
+0 -16 Td
+(30 days of purchase. Monthly broadband reimbursement of 50 dollars is) Tj
+0 -16 Td
+(processed automatically with payroll.) Tj
+0 -16 Td
+ET
+endstream endobj
+12 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 3 0 R >> >> >> endobj
+13 0 obj << /Length 586 >> stream
+BT
+/F1 13 Tf
+72 740 Td
+(Page 5: Security and Password Policy) Tj
+/F1 11 Tf
+0 -24 Td
+(All corporate accounts require multi-factor authentication using a hardware) Tj
+0 -16 Td
+(security key or authenticator app; SMS verification is disabled. Passwords) Tj
+0 -16 Td
+(must be at least 14 characters long and stored exclusively in the approved) Tj
+0 -16 Td
+(vault. When connecting from public networks, engineers must use the corporate) Tj
+0 -16 Td
+(tunnel endpoint VPN-East-02 or VPN-West-04. Lost laptops must be reported) Tj
+0 -16 Td
+(within two hours via Hotline SEC-911.) Tj
+0 -16 Td
+ET
+endstream endobj
+14 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 15 0 R /Resources << /Font << /F1 3 0 R >> >> >> endobj
+15 0 obj << /Length 590 >> stream
+BT
+/F1 13 Tf
+72 740 Td
+(Page 6: Code Review and Git Workflow) Tj
+/F1 11 Tf
+0 -24 Td
+(Every production change requires a pull request with at least one approval) Tj
+0 -16 Td
+(from a code owner and passing automated tests. Direct commits to the main) Tj
+0 -16 Td
+(branch are blocked by repository rules. Feature branches follow the naming) Tj
+0 -16 Td
+(format feat/ticket-id-short-slug and should be squashed before merging. Pull) Tj
+0 -16 Td
+(requests exceeding 400 lines should be split into smaller reviewable commits) Tj
+0 -16 Td
+(to keep review turnaround under 24 hours.) Tj
+0 -16 Td
+ET
+endstream endobj
+16 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 17 0 R /Resources << /Font << /F1 3 0 R >> >> >> endobj
+17 0 obj << /Length 620 >> stream
+BT
+/F1 13 Tf
+72 740 Td
+(Page 7: Deployment and Release Schedule) Tj
+/F1 11 Tf
+0 -24 Td
+(Production deployments happen on Mondays through Thursdays between 9:00 AM and) Tj
+0 -16 Td
+(3:00 PM UTC. Friday afternoon deployments are frozen unless approved by an) Tj
+0 -16 Td
+(incident commander for an urgent hotfix. Each release runs a canary rollout at) Tj
+0 -16 Td
+(10 percent traffic for 20 minutes while monitoring error budgets. If error) Tj
+0 -16 Td
+(code ERR-4012 spikes above 0.5 percent of requests, the deployment script) Tj
+0 -16 Td
+(triggers an automatic rollback to the previous container digest.) Tj
+0 -16 Td
+ET
+endstream endobj
+18 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 19 0 R /Resources << /Font << /F1 3 0 R >> >> >> endobj
+19 0 obj << /Length 595 >> stream
+BT
+/F1 13 Tf
+72 740 Td
+(Page 8: Incident Response and On-Call) Tj
+/F1 11 Tf
+0 -24 Td
+(On-call rotations run weekly from Monday 9:00 AM to the following Monday 9:00) Tj
+0 -16 Td
+(AM. Severity-1 outages affecting customer sign-in or payments require) Tj
+0 -16 Td
+(acknowledgment within 10 minutes and escalation to Tier-3 Escalation Lead if) Tj
+0 -16 Td
+(unresolved after 45 minutes. Every Severity-1 or Severity-2 incident must have) Tj
+0 -16 Td
+(a blameless postmortem published within 48 hours using Postmortem Template) Tj
+0 -16 Td
+(INC-700, tracking concrete prevention tasks.) Tj
+0 -16 Td
+ET
+endstream endobj
+20 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 21 0 R /Resources << /Font << /F1 3 0 R >> >> >> endobj
+21 0 obj << /Length 546 >> stream
+BT
+/F1 13 Tf
+72 740 Td
+(Page 9: Travel and Expense Reimbursement) Tj
+/F1 11 Tf
+0 -24 Td
+(Business travel must be booked at least 14 days before departure using the) Tj
+0 -16 Td
+(company travel portal. Standard meal allowances are capped at 65 dollars per) Tj
+0 -16 Td
+(day for domestic trips and 90 dollars per day for international travel. Hotel) Tj
+0 -16 Td
+(stays should not exceed 220 dollars per night without prior VP sign-off. All) Tj
+0 -16 Td
+(travel claims must reference Cost Center FIN-88 and include itemized receipts.) Tj
+0 -16 Td
+ET
+endstream endobj
+22 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 23 0 R /Resources << /Font << /F1 3 0 R >> >> >> endobj
+23 0 obj << /Length 539 >> stream
+BT
+/F1 13 Tf
+72 740 Td
+(Page 10: Learning Budget and Conferences) Tj
+/F1 11 Tf
+0 -24 Td
+(Northbridge Tech provides an annual learning budget of 1,200 dollars per) Tj
+0 -16 Td
+(employee for courses, technical books, certifications, and conference tickets.) Tj
+0 -16 Td
+(Employees attending an approved conference receive up to three paid conference) Tj
+0 -16 Td
+(days that do not count against annual leave. After attending, staff share a) Tj
+0 -16 Td
+(15-minute summary talk with their team under Knowledge Program LRN-502.) Tj
+0 -16 Td
+ET
+endstream endobj
+24 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 25 0 R /Resources << /Font << /F1 3 0 R >> >> >> endobj
+25 0 obj << /Length 590 >> stream
+BT
+/F1 13 Tf
+72 740 Td
+(Page 11: Data Retention and Customer Privacy) Tj
+/F1 11 Tf
+0 -24 Td
+(Customer support transcripts are anonymized after 90 days and permanently) Tj
+0 -16 Td
+(purged after 365 days unless a legal hold is active. Personally identifiable) Tj
+0 -16 Td
+(information must never appear in application debug logs or local test) Tj
+0 -16 Td
+(fixtures. Database backups are encrypted at rest with AES-256 and rotated) Tj
+0 -16 Td
+(every 30 days under Audit Standard PRIV-904, with quarterly restore drills) Tj
+0 -16 Td
+(documented by infrastructure engineering.) Tj
+0 -16 Td
+ET
+endstream endobj
+26 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 27 0 R /Resources << /Font << /F1 3 0 R >> >> >> endobj
+27 0 obj << /Length 570 >> stream
+BT
+/F1 13 Tf
+72 740 Td
+(Page 12: Performance Reviews and Promotions) Tj
+/F1 11 Tf
+0 -24 Td
+(Formal performance reviews take place twice a year in April and October.) Tj
+0 -16 Td
+(Employees submit a self-reflection two weeks before the review window, paired) Tj
+0 -16 Td
+(with peer feedback from three collaborators. Promotion packets for senior) Tj
+0 -16 Td
+(engineering roles require two consecutive cycles of exceeding expectations and) Tj
+0 -16 Td
+(a system design portfolio reviewed by the architecture panel under Career) Tj
+0 -16 Td
+(Rubric CR-610.) Tj
+0 -16 Td
+ET
+endstream endobj
+xref
+0 28
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000191 00000 n 
+0000000261 00000 n 
+0000000387 00000 n 
+0000000991 00000 n 
+0000001117 00000 n 
+0000001758 00000 n 
+0000001884 00000 n 
+0000002519 00000 n 
+0000002647 00000 n 
+0000003293 00000 n 
+0000003421 00000 n 
+0000004059 00000 n 
+0000004187 00000 n 
+0000004829 00000 n 
+0000004957 00000 n 
+0000005629 00000 n 
+0000005757 00000 n 
+0000006404 00000 n 
+0000006532 00000 n 
+0000007130 00000 n 
+0000007258 00000 n 
+0000007849 00000 n 
+0000007977 00000 n 
+0000008619 00000 n 
+0000008747 00000 n 
+trailer << /Size 28 /Root 1 0 R >>
+startxref
+9369
+%%EOF

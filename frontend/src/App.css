@@ -7,6 +7,12 @@
   padding: 20px 0;
 }
 
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
 .brand {
   display: inline-flex;
   align-items: center;
@@ -519,6 +525,129 @@ button.cite {
   padding-bottom: 14px;
   font-size: 0.85rem;
   color: var(--ink-soft);
+}
+
+/* ---------- Documents panel ---------- */
+
+.docs-panel {
+  margin-bottom: 12px;
+  padding: 14px 16px;
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+}
+
+.docs-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.docs-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.docs-hint {
+  margin: 2px 0 0;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+.docs-upload {
+  padding: 8px 14px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #ffffff;
+  background: var(--ink);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.docs-upload:disabled {
+  background: #9aa4ba;
+  cursor: not-allowed;
+}
+
+.docs-status {
+  margin: 10px 0 0;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  background: var(--paper);
+  border-left: 3px solid var(--ink-soft);
+  border-radius: 0 6px 6px 0;
+}
+
+.docs-status.success {
+  border-left-color: var(--highlight);
+}
+
+.docs-status.error {
+  border-left-color: var(--ink);
+}
+
+.docs-empty {
+  margin: 12px 0 0;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+
+.docs-list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.docs-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.docs-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.docs-meta {
+  flex: none;
+  margin-left: auto;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+
+.docs-delete {
+  flex: none;
+  padding: 4px 10px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.docs-delete:hover:not(:disabled) {
+  border-color: var(--ink);
+}
+
+.docs-delete:disabled {
+  color: var(--ink-soft);
+  cursor: not-allowed;
 }
 
 /* ---------- Small screens ---------- */

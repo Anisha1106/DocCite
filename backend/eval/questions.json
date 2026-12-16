@@ -1,0 +1,22 @@
+[
+  {"question": "What are the core working hours at Northbridge Tech?", "expected_page": 1},
+  {"question": "Which rule governs office badge access hours?", "expected_page": 1},
+  {"question": "How many days of paid vacation do new hires get in their first year?", "expected_page": 2},
+  {"question": "Which form is required to request leave longer than three days?", "expected_page": 2},
+  {"question": "When is a medical certificate needed for sick leave?", "expected_page": 3},
+  {"question": "What is the annual cap on dental and vision reimbursement?", "expected_page": 3},
+  {"question": "Which days are hybrid staff expected to work in the office?", "expected_page": 4},
+  {"question": "What expense code is used for the home-office equipment stipend?", "expected_page": 4},
+  {"question": "What is the minimum length for corporate passwords?", "expected_page": 5},
+  {"question": "Which VPN endpoints should be used on public Wi-Fi?", "expected_page": 5},
+  {"question": "What is the recommended maximum size for a pull request?", "expected_page": 6},
+  {"question": "What triggers an automatic deployment rollback?", "expected_page": 7},
+  {"question": "When are production deployments frozen?", "expected_page": 7},
+  {"question": "How fast must a Severity-1 outage be acknowledged?", "expected_page": 8},
+  {"question": "Which template is used for incident postmortems?", "expected_page": 8},
+  {"question": "What is the domestic daily meal limit during business travel?", "expected_page": 9},
+  {"question": "Which cost center code goes on travel reimbursement claims?", "expected_page": 9},
+  {"question": "How much is the yearly learning and conference budget?", "expected_page": 10},
+  {"question": "How long are support transcripts kept before permanent deletion?", "expected_page": 11},
+  {"question": "In which months do formal performance reviews occur?", "expected_page": 12}
+]
